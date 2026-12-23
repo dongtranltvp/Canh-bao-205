@@ -2,8 +2,8 @@ name: Canh bao NQ205
 
 on:
   schedule:
-    - cron: "0 1 * * *"   # 01:00 UTC = 08:00 giờ Việt Nam
-  workflow_dispatch:       # bấm chạy tay
+    - cron: "0 1 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
